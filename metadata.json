@@ -1,0 +1,8 @@
+
+{
+  "name": "나보는 공부해",
+  "description": "한국어 사용자를 위한 일본어 학습 어플리케이션. 귀여운 '꼬물이' 친구들과 함께 매일 새로운 단어와 문법을 익히고 퀴즈를 풀어보세요.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
